@@ -6,7 +6,7 @@ For further reading go to [ResearchGate - Article](https://www.researchgate.com)
 
 These are as follows:
 
-* Instructions
+* [[Instructions|Setup guide]]
 * Code
 * CAD files for casing
 * Datasheets
